@@ -1,16 +1,17 @@
-## Hi there 👋
+# Morning, I'm NobleHelix82 ☕
 
-<!--
-**NobleHelix82/NobleHelix82** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Platform engineer. There is always a bug.
 
-Here are some ideas to get you started:
+> Hi all, I'm a cloud engineer. Enjoys writing C. Into open source and history.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Any fun fact?**
+I debug better after coffee.
+
+**What do you do?**
+I'm a platform engineer. Just building things. Based in Coimbra, Portugal.
+
+**What do you do outside of code?**
+Loves language learning and hot sauce. Collecting hobbies faster than time.
+
+**What are you working on right now?**
+Around Coimbra, Portugal; Building a small CLI tool; Exploring Python.
